@@ -1,0 +1,15 @@
+# Dataset (downloaded by src/download_data.py) and derived Parquet
+data/data_raw/*
+data/data_clean/*
+!data/**/.gitkeep
+
+# Local Hadoop binaries for Spark on Windows (fetched by the notebook)
+.hadoop/
+
+# Spark / Jupyter / Python artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
