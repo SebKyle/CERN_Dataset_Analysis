@@ -1,0 +1,6 @@
+log,total_events,weekday_off_hours_%,weekend_%,total_after_hours_%
+http,28434423,1.13,1.91,3.04
+email,2629979,1.06,1.92,2.98
+logon,854859,12.53,2.36,14.89
+file,445581,4.26,4.56,8.81
+device,405380,4.37,4.32,8.69

@@ -1,0 +1,7 @@
+method,avg_precision,P@100,P@500,P@1000,R@100,R@500,R@1000
+Z daily spike (self + role),0.036,0.18,0.084,0.067,0.019,0.043,0.069
+Z 14-day shift (self),0.282,0.3,0.512,0.416,0.031,0.265,0.431
+KMeans distance,0.089,0.78,0.156,0.08,0.081,0.081,0.083
+Bisecting KMeans distance,0.088,0.77,0.156,0.084,0.08,0.081,0.087
+"Combined (max of spike, shift, KMeans)",0.261,0.77,0.424,0.308,0.08,0.219,0.319
+Combined + leaving-soon,0.293,0.77,0.344,0.329,0.08,0.178,0.341
