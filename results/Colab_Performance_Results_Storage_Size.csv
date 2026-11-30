@@ -1,0 +1,6 @@
+table,csv_GB,parquet_GB,parquet_%_of_csv
+logon,0.059,0.026,45.032
+device,0.029,0.013,46.416
+file,0.193,0.124,64.065
+email,1.362,0.771,56.605
+total,1.643,0.935,56.89
