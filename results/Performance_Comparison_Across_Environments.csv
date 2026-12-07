@@ -1,0 +1,20 @@
+experiment,setting,Local_median_seconds,Colab_median_seconds,Hellbender_median_seconds
+cores,1,138.647,54.193,193.238
+cores,2,110.07,52.22,127.106
+cores,4,60.157,,61.019
+cores,8,36.026,,34.925
+cores,16,22.701,,22.92
+cores,32,21.802,,21.089
+format,csv,35.567,103.948,35.952
+format,parquet,22.432,51.715,22.039
+shuffle_partitions,8,16.029,50.196,14.693
+shuffle_partitions,32,18.431,57.147,16.674
+shuffle_partitions,64,25.898,60.43,23.422
+shuffle_partitions,200,65.533,86.502,60.844
+shuffle_partitions,800,56.182,185.506,53.007
+caching,cache,35.408,376.454,33.981
+caching,no cache,62.152,344.913,62.865
+join,broadcast,6.714,3.024,6.399
+join,shuffle (sort-merge),8.84,9.998,8.819
+aqe,off,65.141,104.569,61.231
+aqe,on,40.577,55.804,39.409

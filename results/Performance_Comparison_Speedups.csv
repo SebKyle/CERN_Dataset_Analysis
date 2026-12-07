@@ -1,0 +1,4 @@
+environment,csv_GB,parquet_GB,includes_http,max_cores,speedup_at_max_cores,core_efficiency_%,parquet_vs_csv_x,aqe_on_vs_off_x,broadcast_vs_sort_merge_x,cache_vs_no_cache_x,fastest_shuffle_partitions
+Local,16.179,9.077,True,32,6.359,19.873,1.586,1.605,1.317,1.755,8
+Colab,1.643,0.935,False,2,1.038,51.889,2.01,1.874,3.306,0.916,8
+Hellbender,16.179,9.077,True,32,9.163,28.634,1.631,1.554,1.378,1.85,8

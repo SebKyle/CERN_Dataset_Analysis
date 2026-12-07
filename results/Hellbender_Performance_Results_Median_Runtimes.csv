@@ -1,0 +1,20 @@
+experiment,setting,median,fastest,slowest,runs
+aqe,off,61.231,60.77,62.029,3
+aqe,on,39.409,38.894,40.492,3
+caching,cache,33.981,33.591,34.979,3
+caching,no cache,62.865,56.964,63.379,3
+cores,1,193.238,175.134,198.025,3
+cores,16,22.92,22.81,23.778,3
+cores,2,127.106,125.803,128.451,3
+cores,32,21.089,20.88,22.081,3
+cores,4,61.019,59.734,63.303,3
+cores,8,34.925,34.64,35.388,3
+format,csv,35.952,34.949,36.117,3
+format,parquet,22.039,21.146,22.042,3
+join,broadcast,6.399,6.134,6.754,3
+join,shuffle (sort-merge),8.819,8.728,9.186,3
+shuffle_partitions,200,60.844,60.843,61.731,3
+shuffle_partitions,32,16.674,16.662,18.287,3
+shuffle_partitions,64,23.422,22.128,25.12,3
+shuffle_partitions,8,14.693,13.739,16.696,3
+shuffle_partitions,800,53.007,52.777,54.954,3
